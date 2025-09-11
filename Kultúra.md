@@ -1,0 +1,1 @@
+Ebben a topicban a TAW országainak a kulturális dolgairól lehet információt szerezni.
