@@ -1,0 +1,1 @@
+Ebben a subtopicban a TAW országainak vallásairól lehet információt szerezni.
