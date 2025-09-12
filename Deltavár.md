@@ -6,7 +6,7 @@ A deltavári vallás még a világ legelején jött létre. A deltánok a deltá
 - Deltaurusz (Deltaurus) - Deltárin házi dinója, természetisten
 - Szigszoréz (Sigsore) - földisten, férfi
 - Halasztasz (Fishofee) - vízisten, férfi
-- Leneaura (Leneaura) - auraisten1[^1], nő
+- Leneaura (Leneaura) - auraisten1<sup id="fnref1">[1](#fn1)</sup>, nő
 
 ## A név eredete
 A deltavár név eredete abból származik, hogy - ugye a deltánok építették a legelső várakat, már B. C. 50-ben is - és az összes vár építéseben a "Deltán Szabványokat" alkalmazták. Később ezek a várak szimbolizálták a vallást.
@@ -14,5 +14,4 @@ A deltavár név eredete abból származik, hogy - ugye a deltánok építették
 
 ***
 
-
-[^1]: A deltavári vallásban az "aura" akkor növekszik, ha valaki egy jó cselekedetet, vagy valami nagyon sigma dolgot tesz, és ennek az ellentétében csökken. 
+<div id="fn1"><small>[1]: A deltavári vallásban az "aura" akkor növekszik, ha valaki egy jó cselekedetet, vagy valami nagyon sigma dolgot tesz, és ennek az ellentétében csökken. <a href="#fnref1">↩</a></small></div>
