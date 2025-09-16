@@ -1,0 +1,1 @@
+Ebben a topicban a TAW kontinenseiről lehet információt szerezni.
